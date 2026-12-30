@@ -11,28 +11,28 @@
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1"
-        android:autoSizeMaxTextSize="180sp"
-        android:autoSizeMinTextSize="20sp"
+        android:autoSizeMaxTextSize="220sp"
+        android:autoSizeMinTextSize="24sp"
         android:autoSizeStepGranularity="2sp"
         android:autoSizeTextType="uniform"
-        android:fontFamily="sans-serif-light"
+        android:fontFamily="sans-serif-condensed"
         android:format12Hour="HH.mm"
         android:format24Hour="HH.mm"
         android:gravity="center|bottom"
         android:includeFontPadding="false"
-        android:letterSpacing="0.06"
         android:maxLines="1"
         android:shadowColor="#80000000"
         android:shadowDx="1"
         android:shadowDy="1"
         android:shadowRadius="3"
-        android:textColor="#FFFFFF" />
+        android:textColor="#FFFFFF"
+        android:textStyle="bold" />
 
     <TextClock
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="4dp"
-        android:fontFamily="sans-serif"
+        android:layout_marginTop="-6dp"
+        android:fontFamily="sans-serif-condensed"
         android:format12Hour="EEEE, d MMM"
         android:format24Hour="EEEE, d MMM"
         android:gravity="center"
@@ -41,7 +41,7 @@
         android:shadowDx="1"
         android:shadowDy="1"
         android:shadowRadius="2"
-        android:textColor="#E6FFFFFF"
+        android:textColor="#D9FFFFFF"
         android:textSize="14sp" />
 
 </LinearLayout>
