@@ -8,31 +8,42 @@
     android:padding="4dp">
 
     <TextClock
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="3"
+        android:autoSizeMaxTextSize="180sp"
+        android:autoSizeMinTextSize="20sp"
+        android:autoSizeStepGranularity="2sp"
+        android:autoSizeTextType="uniform"
         android:fontFamily="sans-serif-light"
         android:format12Hour="HH:mm"
         android:format24Hour="HH:mm"
+        android:gravity="center|bottom"
         android:includeFontPadding="false"
+        android:maxLines="1"
         android:shadowColor="#80000000"
         android:shadowDx="1"
         android:shadowDy="1"
         android:shadowRadius="3"
-        android:textColor="#FFFFFF"
-        android:textSize="52sp" />
+        android:textColor="#FFFFFF" />
 
     <TextClock
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="2dp"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:autoSizeMaxTextSize="40sp"
+        android:autoSizeMinTextSize="10sp"
+        android:autoSizeStepGranularity="1sp"
+        android:autoSizeTextType="uniform"
         android:fontFamily="sans-serif"
         android:format12Hour="EEEE, d MMM"
         android:format24Hour="EEEE, d MMM"
+        android:gravity="center|top"
+        android:maxLines="1"
         android:shadowColor="#80000000"
         android:shadowDx="1"
         android:shadowDy="1"
         android:shadowRadius="2"
-        android:textColor="#E6FFFFFF"
-        android:textSize="14sp" />
+        android:textColor="#E6FFFFFF" />
 
 </LinearLayout>
