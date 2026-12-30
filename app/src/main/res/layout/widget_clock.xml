@@ -18,7 +18,7 @@
         android:fontFamily="sans-serif-condensed"
         android:format12Hour="HH.mm"
         android:format24Hour="HH.mm"
-        android:gravity="center|bottom"
+        android:gravity="start|bottom"
         android:includeFontPadding="false"
         android:maxLines="1"
         android:shadowColor="#80000000"
@@ -29,19 +29,22 @@
         android:textStyle="bold" />
 
     <TextClock
-        android:layout_width="wrap_content"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="-6dp"
+        android:layout_marginStart="6dp"
+        android:layout_marginTop="-14dp"
         android:fontFamily="sans-serif-condensed"
         android:format12Hour="EEEE, d MMM"
         android:format24Hour="EEEE, d MMM"
-        android:gravity="center"
+        android:gravity="start"
+        android:letterSpacing="0.04"
         android:maxLines="1"
         android:shadowColor="#80000000"
         android:shadowDx="1"
         android:shadowDy="1"
         android:shadowRadius="2"
-        android:textColor="#D9FFFFFF"
-        android:textSize="14sp" />
+        android:textColor="#E6FFFFFF"
+        android:textSize="20sp"
+        android:textStyle="bold" />
 
 </LinearLayout>
